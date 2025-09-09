@@ -1,0 +1,225 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+}
+.header{
+    background-color: #ff550a;
+}
+
+/* Header Container */
+.head-body {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+/* Left Side (Logo + Name) */
+.nav-left {
+  display: flex;
+  align-items: center;
+  margin-left: 130px;
+  margin-top:30px;
+  gap: 5px;
+
+  font-family: 'Cinzel', serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #ffffff;
+  letter-spacing: 3px;
+  text-transform: capitalize;
+}
+
+.nav-left img {
+  width: 80px;
+  height: 70px;
+}
+
+/* Right Side (Search + Sign-In Button) */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+/* Search Box */
+.input-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 280px;
+  height: 25px;
+  padding: 10px 15px;
+
+  background: #ffffff;
+  border-radius: 25px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.input-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-box i {
+  font-size: 16px;
+  color: gray;
+}
+
+.input-box .left-icon {
+  margin-right: 10px;
+  color: #ff550a; /* Orange location pin */
+}
+
+.input-box .right-icon {
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+/* Sign-In Button */
+.sign-in button {
+  position: relative;
+  margin-top: 30px;
+  width: 100px;
+  height: 45px;
+  padding: 10px 15px;
+  text-decoration: none;
+
+  background: black;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: bold;
+  border: 1px solid black;
+  border-radius: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.sign-in button a{
+  text-decoration: none;
+  color: #ffffff;
+}
+.info{
+    display: flex;
+    justify-content: space-between;
+}
+.tag{ 
+    margin-top: 90px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 50px;
+    font-weight: 700;
+    color:#ffffff;
+    line-height: 70px;
+
+}
+.veg{
+    width: 200px;
+    height: 310px;
+}
+.veg2{
+    width: 200px;
+    height: 340px;
+}
+.options{
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  
+}
+.opt1 {
+  width: 350px;
+  height: 300px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  margin-bottom: 60px;
+
+}
+.opt1 h3{
+  color: rgb(52, 50, 50);
+  font-size: 35px;
+  font-weight: 500px;
+  margin-left: 20px;
+  margin-top: 30px;
+}
+.opt1 h4{
+  color: rgb(85, 79, 79);
+  font-size: 25px;
+  font-weight: 200px;
+  margin-left: 20px;
+  margin-top: 10px;
+}
+.opt1 h5{
+  color:#ff550a;
+  font-size: 20px;
+  font-weight: 200px;
+  margin-left: 20px;
+  margin-top: 10px;
+
+}
+
+.simg1{
+  width: 150px;
+  height: 130px;
+  margin-left: 190px;
+  
+}
+
+.opt2 {
+  width: 350px;
+  height: 300px;
+  background-color: #ffffff;
+  border-radius: 20px;
+}
+.opt2 h3{
+  color: rgb(52, 50, 50);
+  font-size: 35px;
+  font-weight: 500px;
+  margin-left: 20px;
+  margin-top: 30px;
+}
+.opt2 h4{
+  color: rgb(85, 79, 79);
+  font-size: 25px;
+  font-weight: 200px;
+  margin-left: 20px;
+  margin-top: 10px;
+}
+.opt2 h5{
+  color:#ff550a;
+  font-size: 20px;
+  font-weight: 200px;
+  margin-left: 20px;
+  margin-top: 10px;
+
+}
+.opt3 {
+  width: 350px;
+  height: 300px;
+  background-color: #ffffff;
+  border-radius: 20px;
+}
+.opt3 h3{
+  color: rgb(52, 50, 50);
+  font-size: 35px;
+  font-weight: 500px;
+  margin-left: 20px;
+  margin-top: 30px;
+}
+.opt3 h4{
+  color: rgb(85, 79, 79);
+  font-size: 25px;
+  font-weight: 200px;
+  margin-left: 20px;
+  margin-top: 10px;
+}
+.opt3 h5{
+  color:#ff550a;
+  font-size: 20px;
+  font-weight: 200px;
+  margin-left: 20px;
+  margin-top: 10px;
+
+}
